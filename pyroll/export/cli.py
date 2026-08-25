@@ -35,7 +35,7 @@ def export_json(state: State, file: Path):
 )
 @click.pass_obj
 def export_csv(state: State, file: Path):
-    """Exports the simulation results to JSON and writes them to FILE."""
+    """Exports the simulation results to CSV and writes them to FILE."""
     log = logging.getLogger(__name__)
 
     exported = to_pandas(state.sequence)
